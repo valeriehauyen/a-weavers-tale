@@ -8,9 +8,7 @@ A pixel-art puzzle game for phones, based on the Greek myth of Arachne. Athena c
 
 ## Why I made this
 
-<!-- Valerie: replace the line below with your story. -->
-
-_My story goes here._
+I made this as a Christmas gift for my best friend, who is a weaver. The levels are based on memories we share, and the story comes from the Greek myth of Arachne.
 
 ## What's in it
 
